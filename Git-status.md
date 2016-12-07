@@ -1,0 +1,3 @@
+- Working directori
+- Stading Area
+- Repository
